@@ -7,7 +7,7 @@ reset_command = "!reset"
 reset_message = "The memory was reset"
 
 [ollama]
-model = "llama3.1:8b"
+model = "gemma4"
 host = "http://localhost:11434"
 
 [chat]
